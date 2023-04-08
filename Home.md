@@ -3,4 +3,4 @@ Die MyTrips-App soll die Google Maps API zu nutzen, um Benutzern die Möglichkei
 
 # WireFrames
 
-![](https://th-koeln.sciebo.de/s/0kpu8PxSRQ1jRSh)
+![WireFrames](https://th-koeln.sciebo.de/s/0kpu8PxSRQ1jRSh)
